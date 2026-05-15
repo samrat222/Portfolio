@@ -294,16 +294,16 @@ function Projects({ activeFilter, setActiveFilter, visibleProjects }) {
         </div>
       </Reveal>
 
-      <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
+      <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-2">
         {visibleProjects.map((project, index) => (
           <Reveal key={project.title} delay={index * 80}>
             <article className={`project-card ${project.featured ? 'project-featured' : ''}`}>
-              <div className="mb-8 flex items-start justify-between gap-4">
+              <div className="mb-6 flex items-start justify-between gap-4 sm:mb-8">
                 <div>
-                  <p className="text-sm font-semibold uppercase tracking-[0.2em] text-coral dark:text-coral">
+                  <p className="text-xs font-semibold uppercase tracking-[0.2em] text-coral dark:text-coral sm:text-sm">
                     {project.type}
                   </p>
-                  <h3 className="mt-3 font-display text-3xl font-semibold text-ink dark:text-white">
+                  <h3 className="mt-3 font-display text-3xl font-semibold text-ink dark:text-white sm:text-4xl">
                     {project.title}
                   </h3>
                 </div>
@@ -331,7 +331,7 @@ function Projects({ activeFilter, setActiveFilter, visibleProjects }) {
 
 function ProjectBlock({ label, text }) {
   return (
-    <div className="mt-5 border-l border-slate-200 pl-4 dark:border-white/10">
+    <div className="project-block mt-5 border-l border-slate-200 pl-4 dark:border-white/10">
       <p className="text-xs font-bold uppercase tracking-[0.18em] text-slate-400">{label}</p>
       <p className="mt-2 leading-7 text-slate-600 dark:text-slate-300">{text}</p>
     </div>
@@ -406,8 +406,8 @@ function Achievements() {
 
 function Contact() {
   return (
-    <section id="contact" className="px-5 py-24 md:px-8">
-      <Reveal className="contact-panel mx-auto max-w-6xl rounded-[2rem] p-8 text-white shadow-lift md:p-14">
+    <section id="contact" className="px-4 py-16 sm:px-5 md:px-8 md:py-24">
+      <Reveal className="contact-panel mx-auto max-w-6xl rounded-[1.6rem] p-6 text-white shadow-lift sm:rounded-[2rem] md:p-14">
         <div className="grid gap-10 md:grid-cols-[1fr_0.8fr] md:items-end">
           <div>
             <p className="mb-4 text-xs font-semibold uppercase tracking-[0.22em] text-emerald-300 dark:text-pine">
@@ -416,7 +416,7 @@ function Contact() {
             <h2 className="font-display text-4xl font-semibold leading-tight md:text-6xl">
               Let’s build something that feels considered.
             </h2>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300 dark:text-slate-600">
+            <p className="mt-5 max-w-2xl text-base leading-7 text-white/78 md:mt-6 md:text-lg md:leading-8">
               I’m open to product engineering conversations around React Native, mobile architecture,
               fintech workflows, healthcare apps, and CI/CD automation.
             </p>

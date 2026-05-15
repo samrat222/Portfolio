@@ -448,3 +448,85 @@ body {
   opacity: 1;
   transform: translateY(0);
 }
+
+@media (max-width: 640px) {
+  .filter-bar {
+    justify-content: flex-start;
+    width: 100%;
+    border-radius: 1.25rem;
+    padding: 0.35rem;
+    scrollbar-width: none;
+  }
+
+  .filter-bar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-bar button {
+    min-width: max-content;
+    padding: 0.7rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .project-card {
+    border-radius: 1.45rem;
+    padding: 1.35rem;
+  }
+
+  .project-card h3 {
+    font-size: 2.25rem;
+    line-height: 1.05;
+  }
+
+  .project-card > div:first-child {
+    align-items: flex-start;
+  }
+
+  .project-card > div:first-child > span {
+    max-width: 5rem;
+    border-radius: 1rem;
+    padding: 0.55rem 0.8rem;
+    text-align: center;
+    line-height: 1.15;
+  }
+
+  .project-block {
+    margin-top: 1.2rem;
+    padding-left: 1rem;
+  }
+
+  .project-block p:last-child {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+
+  .contact-panel {
+    min-height: auto;
+    background: linear-gradient(145deg, #0f172a 0%, #0f766e 58%, #0891b2 100%);
+  }
+
+  .contact-panel h2 {
+    font-size: clamp(2.35rem, 11vw, 3.35rem);
+    line-height: 1.08;
+  }
+
+  .contact-panel p {
+    color: rgba(255, 255, 255, 0.76);
+  }
+
+  .contact-link {
+    width: 100%;
+    min-width: 0;
+    border-radius: 1.25rem;
+    background: rgba(255, 255, 255, 0.94);
+    color: #080b18;
+    padding: 1rem;
+    font-size: clamp(0.92rem, 4vw, 1rem);
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-link svg {
+    flex: 0 0 auto;
+  }
+}
