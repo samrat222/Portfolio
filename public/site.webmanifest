@@ -1,0 +1,18 @@
+{
+  "name": "Samrat Kumar Borah | Software Engineer",
+  "short_name": "Samrat Borah",
+  "description": "Official portfolio of Samrat Kumar Borah, Software Engineer specializing in React Native and TypeScript.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f8ff",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

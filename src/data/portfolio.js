@@ -5,6 +5,8 @@ export const profile = {
   email: 'samratborah111@gmail.com',
   phone: '+91 9101053595',
   linkedin: 'LinkedIn',
+  linkedinUrl: 'https://www.linkedin.com/in/samrat-borah11/',
+  websiteUrl: 'https://www.samratborah.in/',
   summary:
     'Software Engineer specializing in cross-platform mobile applications using React Native, TypeScript, and Node.js. Experienced in fintech, healthcare, CI/CD automation, scalable architecture, and performance optimization.',
   resumeUrl: '/samrat-kumar-borah-resume.pdf',

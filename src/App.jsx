@@ -446,6 +446,10 @@ function Contact() {
               <Icon name="phone" className="h-5 w-5" />
               {profile.phone}
             </a>
+            <a className="contact-link" href={profile.linkedinUrl} rel="me noreferrer" target="_blank">
+              <Icon name="external" className="h-5 w-5" />
+              LinkedIn profile
+            </a>
             <a className="contact-link" href={profile.resumeUrl} download>
               <Icon name="download" className="h-5 w-5" />
               Download resume
