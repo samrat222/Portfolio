@@ -138,19 +138,91 @@ body {
 }
 
 @media (max-width: 768px) {
+  .hero-gradient,
+  .gradient-title,
+  .contact-panel,
+  .button-primary {
+    animation: none !important;
+  }
+
+  .gradient-title {
+    background-position: 50% 50%;
+  }
+
+  .profile-card {
+    animation: none !important;
+  }
+
+  header,
+  .eyebrow-chip,
+  .button-secondary,
+  .profile-card,
+  .profile-card-header,
+  .profile-statement,
+  .focus-chip,
+  .filter-bar,
+  .about-tile,
+  .skill-card,
+  .project-card,
+  .timeline-card,
+  .achievement-card {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+
+  .hero-gradient {
+    background:
+      linear-gradient(130deg, rgba(34, 211, 238, 0.12), transparent 38%),
+      linear-gradient(240deg, rgba(251, 113, 133, 0.12), transparent 42%);
+  }
+
+  .profile-card,
+  .about-tile,
+  .skill-card,
+  .project-card,
+  .timeline-card,
+  .achievement-card {
+    box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+  }
+
+  .contact-panel {
+    background: linear-gradient(135deg, #111827, #0f766e 58%, #2563eb);
+  }
+
+  .floating-tech-layer {
+    position: absolute;
+    opacity: 0.32;
+    height: 100vh;
+  }
+
   .floating-tech {
-    opacity: 0.14;
+    opacity: 0.1;
     width: 3.5rem;
     height: 3.5rem;
+    animation: none !important;
+    mix-blend-mode: normal;
+  }
+
+  .floating-tech::before {
+    display: none;
   }
 
   .floating-tech img {
     width: 2.55rem;
     height: 2.55rem;
+    filter: none;
+    animation: none !important;
   }
 
-  .floating-tech:nth-child(n + 12) {
+  .floating-tech:nth-child(n + 7) {
     display: none;
+  }
+
+  .reveal {
+    transform: translateY(16px);
+    transition:
+      opacity 420ms ease,
+      transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1);
   }
 }
 
@@ -168,6 +240,8 @@ body {
 @layer components {
   .section-shell {
     @apply px-5 py-24 md:px-8 md:py-32;
+    content-visibility: auto;
+    contain-intrinsic-size: 900px;
   }
 
   .button-primary,
