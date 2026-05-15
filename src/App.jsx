@@ -294,12 +294,12 @@ function Projects({ activeFilter, setActiveFilter, visibleProjects }) {
         </div>
       </Reveal>
 
-      <div className="mx-auto grid max-w-7xl gap-5 lg:grid-cols-2">
+      <div className="mx-auto grid w-full max-w-7xl gap-5 overflow-hidden lg:grid-cols-2">
         {visibleProjects.map((project, index) => (
-          <Reveal key={project.title} delay={index * 80}>
+          <Reveal key={project.title} delay={index * 80} className="min-w-0">
             <article className={`project-card ${project.featured ? 'project-featured' : ''}`}>
-              <div className="mb-6 flex items-start justify-between gap-4 sm:mb-8">
-                <div>
+              <div className="project-card-head mb-6 flex items-start justify-between gap-4 sm:mb-8">
+                <div className="min-w-0">
                   <p className="text-xs font-semibold uppercase tracking-[0.2em] text-coral dark:text-coral sm:text-sm">
                     {project.type}
                   </p>
@@ -307,7 +307,7 @@ function Projects({ activeFilter, setActiveFilter, visibleProjects }) {
                     {project.title}
                   </h3>
                 </div>
-                <span className="rounded-full border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-500 dark:border-white/10 dark:text-slate-300">
+                <span className="project-badge rounded-full border border-slate-200 px-3 py-1 text-xs font-semibold text-slate-500 dark:border-white/10 dark:text-slate-300">
                   Case study
                 </span>
               </div>

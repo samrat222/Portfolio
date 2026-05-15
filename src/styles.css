@@ -469,23 +469,30 @@ body {
   }
 
   .project-card {
-    border-radius: 1.45rem;
-    padding: 1.35rem;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 1.35rem;
+    padding: 1.15rem;
   }
 
   .project-card h3 {
-    font-size: 2.25rem;
-    line-height: 1.05;
+    font-size: clamp(2rem, 13vw, 2.7rem);
+    line-height: 1;
+    overflow-wrap: anywhere;
   }
 
-  .project-card > div:first-child {
+  .project-card-head {
+    flex-direction: column;
     align-items: flex-start;
+    gap: 1rem;
   }
 
-  .project-card > div:first-child > span {
-    max-width: 5rem;
+  .project-badge {
+    max-width: none;
     border-radius: 1rem;
-    padding: 0.55rem 0.8rem;
+    padding: 0.55rem 0.85rem;
     text-align: center;
     line-height: 1.15;
   }
@@ -496,8 +503,14 @@ body {
   }
 
   .project-block p:last-child {
-    font-size: 1rem;
-    line-height: 1.75;
+    font-size: 0.98rem;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+  }
+
+  .project-card .stack-chip {
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 
   .contact-panel {
