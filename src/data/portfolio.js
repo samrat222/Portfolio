@@ -56,6 +56,16 @@ export const projects = [
     impact:
       'Contributed to more than 90% of the React Native codebase while improving maintainability and payment journey reliability.',
     stack: ['React Native', 'TypeScript', 'REST APIs', 'Payments', 'App Store', 'Play Store'],
+    links: [
+      {
+        label: 'Play Store',
+        url: 'https://play.google.com/store/apps/details?id=com.tenant.rentsavvy',
+      },
+      {
+        label: 'App Store',
+        url: 'https://apps.apple.com/app/id6758211604',
+      },
+    ],
     featured: true,
   },
   {
@@ -67,6 +77,12 @@ export const projects = [
       'Engineered React Native workflows focused on clean state handling, predictable API flows, and scalable mobile architecture.',
     impact: 'Reduced reimbursement processing time by 35%.',
     stack: ['React Native', 'TypeScript', 'Healthcare', 'API workflows', 'App Store'],
+    links: [
+      {
+        label: 'App Store',
+        url: 'https://apps.apple.com/us/app/coremax-cloud/id6739446104',
+      },
+    ],
     featured: true,
   },
   {
@@ -91,6 +107,12 @@ export const projects = [
     impact:
       'Created a centralized interface for operational visibility across university workflows.',
     stack: ['React.js', 'Dashboards', 'Attendance', 'Web app'],
+    links: [
+      {
+        label: 'Live',
+        url: 'https://university-management-webapp.vercel.app/',
+      },
+    ],
     featured: false,
   },
   {

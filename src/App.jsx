@@ -314,6 +314,22 @@ function Projects({ activeFilter, setActiveFilter, visibleProjects }) {
               <ProjectBlock label="Problem" text={project.problem} />
               <ProjectBlock label="Solution" text={project.solution} />
               <ProjectBlock label="Impact" text={project.impact} />
+              {project.links?.length > 0 && (
+                <div className="mt-7 flex flex-wrap gap-2">
+                  {project.links.map((link) => (
+                    <a
+                      key={link.url}
+                      className="project-link"
+                      href={link.url}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {link.label}
+                      <Icon name="external" className="h-3.5 w-3.5" />
+                    </a>
+                  ))}
+                </div>
+              )}
               <div className="mt-7 flex flex-wrap gap-2">
                 {project.stack.map((item) => (
                   <span key={item} className="stack-chip">
